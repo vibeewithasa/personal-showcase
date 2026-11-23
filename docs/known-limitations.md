@@ -18,6 +18,10 @@ This list is based on current source inspection; it is not a report of completed
 
 The mobile checkbox in `NavBar.tsx` toggles `isOpen` through `onChange`, and the Home/Contact links close the panel on click. The component currently does **not** register an Escape-key handler to dismiss the open overlay or restore focus to the menu toggle. Combined with the hidden-link focus issue above, this makes keyboard navigation worth checking before production release. Test Escape, the focused element after closure, and the return to page content with a keyboard and screen reader; implement the fix in a separately reviewed UI change.
 
+## Mobile menu and browser Back/Forward
+
+`NavBar.tsx` receives the current route through `useLocation()`, but the mobile overlay's `isOpen` state changes only when its checkbox is toggled or the on-page Home/Contact links are clicked. Browser **Back/Forward** or other programmatic history changes do **not** explicitly close the overlay. That means an overlay opened on one route may stay open over another route until the user dismisses it, independently of the already documented missing `/contact` page. Test history changes with the overlay expanded, verify the updated URL and visible navigation, and check focus restoration with a keyboard. Implement route-aware dismissal only after reviewing intended behavior and accessibility. The source risk is documented; **no browser run has confirmed it**. See the matching scenario in `docs/manual-qa.md`.
+
 ## Project cards
 
 `Project.tsx` gives each card `role="button"`, `tabIndex={0}`, and a pointer cursor, but supplies neither an `onClick` handler nor keyboard activation. Cards therefore suggest an action without implementing one. Decide whether cards should navigate to project details or instead be presented as non-interactive content.
