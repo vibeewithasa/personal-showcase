@@ -47,3 +47,7 @@ The current `package.json` exposes `lint` and `build` scripts but no test script
 ## Logo alternative text is generic
 
 Both `AboutMeContent.tsx` and the header image in `NavBar.tsx` use `alt="Logo"`. The linked header image does not identify the destination or brand by name. Review the intended accessible text for each separate image with the content owner; a decorative image and a standalone home link have different naming requirements. This finding is from source inspection only.
+
+## JavaScript-disabled visit
+
+`index.html` contains an empty `#root` mount node and no `noscript` message. If scripting is disabled or the application bundle fails to load, there is no authored static portfolio content in that shell. Check this failure mode separately from remote image failures; any static fallback should be reviewed as a functional change.
