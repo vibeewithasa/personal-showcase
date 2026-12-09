@@ -140,3 +140,7 @@ Record broken URLs and unauthorized assets as release blockers; do not substitut
 - In a disposable local branch, temporarily substitute a longer title containing multiple words and another containing an uninterrupted token.
 - Inspect the 320 px layout and desktop split card for wrapping, clipped text and image-column overlap. Repeat with enlarged browser text.
 - Restore the original approved title before committing. Record any layout defect; this is a proposed regression test, not a completed run.
+
+## Repeated project viewport entrances
+
+The second and third cards pass `once={false}` to `AnimatedSection`, unlike its default of `true`. Scroll each card fully out of view, return slowly, then rapidly reverse scrolling while the entrance is in progress. Verify that the title and image recover to a legible visible state after motion finishes; repeat with keyboard navigation. Record any persistent invisibility rather than assuming the inline opacity fallback guarantees it.
