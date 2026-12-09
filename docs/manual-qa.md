@@ -144,3 +144,7 @@ Record broken URLs and unauthorized assets as release blockers; do not substitut
 ## Repeated project viewport entrances
 
 The second and third cards pass `once={false}` to `AnimatedSection`, unlike its default of `true`. Scroll each card fully out of view, return slowly, then rapidly reverse scrolling while the entrance is in progress. Verify that the title and image recover to a legible visible state after motion finishes; repeat with keyboard navigation. Record any persistent invisibility rather than assuming the inline opacity fallback guarantees it.
+
+## Project card touch and hover comparison
+
+On a touch device, tap a card and then scroll away; compare the transient overlay and title treatment with desktop hover and pointer release. `Project.tsx` currently has visual active/hover styles but no actual project activation. Verify the base title remains readable when the transient state clears, and record the missing action independently of visual styling.
