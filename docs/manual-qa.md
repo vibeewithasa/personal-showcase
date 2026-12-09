@@ -148,3 +148,7 @@ The second and third cards pass `once={false}` to `AnimatedSection`, unlike its 
 ## Project card touch and hover comparison
 
 On a touch device, tap a card and then scroll away; compare the transient overlay and title treatment with desktop hover and pointer release. `Project.tsx` currently has visual active/hover styles but no actual project activation. Verify the base title remains readable when the transient state clears, and record the missing action independently of visual styling.
+
+## Release evidence record
+
+For each actual preview or deployment review, record the Git commit, target URL, browser and viewport, date, build/lint exit codes, and observed result for each critical check. Use `pass`, `fail`, or `not run` rather than assuming an unchecked item passed. Attach reproduction steps for failures and identify whether they occur in the local build, hosted site, or both.
