@@ -59,3 +59,7 @@ These steps are separate from changing a project image, and do not imply that me
 5. Preview the production build with `npm run preview`.
 
 Do not commit private contact information or assets without permission to publish them.
+
+## Cover composition and cropping
+
+`Project.tsx` uses `object-cover`, a fixed `h-80` image on small screens and `md:h-full` on wider layouts. Approve each replacement cover at narrow and wide widths, especially images with subjects near the frame edges. Keep the original approved source available so a crop can be corrected without recompressing a downloaded derivative.
