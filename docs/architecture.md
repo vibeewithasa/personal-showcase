@@ -42,3 +42,7 @@ Before publishing navigation updates, directly open `/contact` and a random unkn
 ## Validation
 
 Use `npm run lint` for ESLint and `npm run build` for TypeScript plus Vite production compilation. The repository does not currently define a `test` script.
+
+## Build and preview boundaries
+
+`npm run build` executes `tsc -b && vite build`; a successful run produces a static bundle, not a deployed website. `npm run preview` serves the built bundle locally and is useful for detecting differences from the development server. Record the exact commit and build command when reviewing a release; verify the real hosting origin separately.
