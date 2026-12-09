@@ -63,3 +63,7 @@ Do not commit private contact information or assets without permission to publis
 ## Cover composition and cropping
 
 `Project.tsx` uses `object-cover`, a fixed `h-80` image on small screens and `md:h-full` on wider layouts. Approve each replacement cover at narrow and wide widths, especially images with subjects near the frame edges. Keep the original approved source available so a crop can be corrected without recompressing a downloaded derivative.
+
+## Coordinating the two logo assets
+
+The navbar and About section reference separate Cloudinary image URLs; the document favicon uses the navbar image URL. Treat these as three publication surfaces when replacing brand artwork. Confirm that the compact header asset remains identifiable at its displayed size and that the larger About asset has the intended proportions, without assuming either source file can replace the other unchanged.
