@@ -46,3 +46,7 @@ Use `npm run lint` for ESLint and `npm run build` for TypeScript plus Vite produ
 ## Build and preview boundaries
 
 `npm run build` executes `tsc -b && vite build`; a successful run produces a static bundle, not a deployed website. `npm run preview` serves the built bundle locally and is useful for detecting differences from the development server. Record the exact commit and build command when reviewing a release; verify the real hosting origin separately.
+
+## Animation ownership and defaults
+
+The home page uses three distinct entrance paths: an outer Framer Motion header, CSS `animate-fadeIn` on the About and first project wrappers, and `AnimatedSection` for later projects. `AnimatedSection` supports `fade` and `fadeUp`, defaults to `fade` and a one-time viewport entrance; Home explicitly opts its later cards into repeated entrances. Review all three paths before introducing a shared animation policy.
