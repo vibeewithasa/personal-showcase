@@ -134,3 +134,9 @@ The project images in `src/pages/Home.tsx` and header logo in `src/components/Na
 - [ ] Check that the new-tab links retain `rel="noopener noreferrer"` when changing markup.
 
 Record broken URLs and unauthorized assets as release blockers; do not substitute unrelated stock images just to make the page appear complete.
+
+## Long project titles
+
+- In a disposable local branch, temporarily substitute a longer title containing multiple words and another containing an uninterrupted token.
+- Inspect the 320 px layout and desktop split card for wrapping, clipped text and image-column overlap. Repeat with enlarged browser text.
+- Restore the original approved title before committing. Record any layout defect; this is a proposed regression test, not a completed run.
