@@ -43,3 +43,7 @@ Project metadata and remote image URLs are hard-coded in `Home.tsx`. Updates req
 ## Verification boundary
 
 The current `package.json` exposes `lint` and `build` scripts but no test script. These notes do not imply that either command or a browser audit has been run as part of this documentation update.
+
+## Logo alternative text is generic
+
+Both `AboutMeContent.tsx` and the header image in `NavBar.tsx` use `alt="Logo"`. The linked header image does not identify the destination or brand by name. Review the intended accessible text for each separate image with the content owner; a decorative image and a standalone home link have different naming requirements. This finding is from source inspection only.
