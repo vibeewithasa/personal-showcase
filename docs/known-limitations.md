@@ -55,3 +55,7 @@ Both `AboutMeContent.tsx` and the header image in `NavBar.tsx` use `alt="Logo"`.
 ## No independent project-detail URLs
 
 The three Project instances are rendered directly by Home and no project-detail routes are registered. A project title or its image URL is not an independent portfolio page. Until reviewed routes exist, avoid advertising deep links to individual projects or assuming that selecting a card opens a gallery.
+
+## Social link previews
+
+The HTML entry defines a title and favicon. It has no Open Graph or Twitter card tags, so share services can choose their own preview image or text. If a release depends on a specific preview, inspect how the final public URL appears in the intended service and record the result alongside the release evidence.
