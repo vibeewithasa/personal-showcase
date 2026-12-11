@@ -164,3 +164,7 @@ In a disposable local checkout, exercise a portrait and a landscape cover with t
 ## End-of-page reading order
 
 Scroll from the third project to the bottom of the home page. Verify the CHRIZ footer label remains legible and that there is no accidental clipping or unreachable content at narrow viewport widths. In the accessibility tree, distinguish the visible footer label from a semantic contentinfo landmark; the current Home markup uses a div for that label.
+
+## Direct links to home sections
+
+Open `/#about` and `/#projects` directly in a fresh tab. After the page finishes rendering, check which section is visible and whether the fixed header covers its opening content. Repeat on a phone and on the hosted build before sharing either fragment. Compare direct load with appending the same fragment on an already rendered home page, since the target elements are created by React.
