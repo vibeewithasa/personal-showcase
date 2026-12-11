@@ -168,3 +168,7 @@ Scroll from the third project to the bottom of the home page. Verify the CHRIZ f
 ## Direct links to home sections
 
 Open `/#about` and `/#projects` directly in a fresh tab. After the page finishes rendering, check which section is visible and whether the fixed header covers its opening content. Repeat on a phone and on the hosted build before sharing either fragment. Compare direct load with appending the same fragment on an already rendered home page, since the target elements are created by React.
+
+## Forced-color keyboard review
+
+With a Windows contrast theme active, navigate through the header links, mobile menu toggle and project cards using Tab and Shift+Tab. Check where focus is drawn and whether it remains visible over images and dark backgrounds. Inspect the current-page indicator and mobile menu control as well as the links. Record the browser and theme so a visual regression can be reproduced.
