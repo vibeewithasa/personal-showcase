@@ -172,3 +172,7 @@ Open `/#about` and `/#projects` directly in a fresh tab. After the page finishes
 ## Forced-color keyboard review
 
 With a Windows contrast theme active, navigate through the header links, mobile menu toggle and project cards using Tab and Shift+Tab. Check where focus is drawn and whether it remains visible over images and dark backgrounds. Inspect the current-page indicator and mobile menu control as well as the links. Record the browser and theme so a visual regression can be reproduced.
+
+## Short mobile viewports
+
+Use a landscape phone or a short browser window while the layout still shows the mobile menu. Expand the panel and check whether the last social link and the close control remain reachable by touch and keyboard. Repeat with browser text enlarged. Capture the viewport dimensions, text setting and any clipped controls in the release notes.
