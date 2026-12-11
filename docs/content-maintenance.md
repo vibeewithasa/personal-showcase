@@ -71,3 +71,7 @@ The navbar and About section reference separate Cloudinary image URLs; the docum
 ## Reordering projects
 
 The first Project in `Home.tsx` uses the CSS entrance animation, while the later two use `AnimatedSection` and the second also sets `reverse`. When changing portfolio order, review the wrappers, section IDs and alternating layout together rather than moving only titles. Verify that the intended project name still matches each cover.
+
+## Record publication rights with each asset
+
+When replacing a project cover, logo or font, record its owner or source, the approved use and the exact file or public URL in the project's asset records. For commissioned photography, record the approved credit and whether reuse outside the portfolio is covered. Keep the record with the approved original so a later crop, rebrand or template release can be traced to the same permission.
