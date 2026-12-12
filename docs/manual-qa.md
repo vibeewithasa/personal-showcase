@@ -152,3 +152,7 @@ On a touch device, tap a card and then scroll away; compare the transient overla
 ## Release evidence record
 
 For each actual preview or deployment review, record the Git commit, target URL, browser and viewport, date, build/lint exit codes, and observed result for each critical check. Use `pass`, `fail`, or `not run` rather than assuming an unchecked item passed. Attach reproduction steps for failures and identify whether they occur in the local build, hosted site, or both.
+
+## Fixed header at browser zoom
+
+At 100%, 200% and 400% browser zoom, inspect the beginning of the About section and the first project. The fixed navigation and the About wrapper's `pt-24 md:pt-28` spacing should be reviewed together; verify the logo and caption remain reachable without hidden content. Record viewport dimensions and zoom if the header overlaps the page.
