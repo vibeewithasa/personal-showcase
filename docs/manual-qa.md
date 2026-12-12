@@ -160,3 +160,7 @@ At 100%, 200% and 400% browser zoom, inspect the beginning of the About section 
 ## Mixed cover aspect ratios
 
 In a disposable local checkout, exercise a portrait and a landscape cover with the existing Project component. Check the mobile fixed-height image, desktop reversed second-card layout and title alignment. Restore approved artwork after the check. A visually acceptable crop in one layout is not evidence that the other layout preserves the subject.
+
+## End-of-page reading order
+
+Scroll from the third project to the bottom of the home page. Verify the CHRIZ footer label remains legible and that there is no accidental clipping or unreachable content at narrow viewport widths. In the accessibility tree, distinguish the visible footer label from a semantic contentinfo landmark; the current Home markup uses a div for that label.
