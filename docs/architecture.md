@@ -50,3 +50,7 @@ Use `npm run lint` for ESLint and `npm run build` for TypeScript plus Vite produ
 ## Animation ownership and defaults
 
 The home page uses three distinct entrance paths: an outer Framer Motion header, CSS `animate-fadeIn` on the About and first project wrappers, and `AnimatedSection` for later projects. `AnimatedSection` supports `fade` and `fadeUp`, defaults to `fade` and a one-time viewport entrance; Home explicitly opts its later cards into repeated entrances. Review all three paths before introducing a shared animation policy.
+
+## Local font packaging boundary
+
+`src/index.css` declares the `kenygraffiti` family via a relative `./assets/fonts/Graffiti.ttf` URL. A production asset review should inspect the emitted font request and the CSS that actually uses the family. Declaring a font face does not by itself establish that visible elements select that font or that it can legally be redistributed.
