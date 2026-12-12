@@ -51,3 +51,7 @@ Both `AboutMeContent.tsx` and the header image in `NavBar.tsx` use `alt="Logo"`.
 ## JavaScript-disabled visit
 
 `index.html` contains an empty `#root` mount node and no `noscript` message. If scripting is disabled or the application bundle fails to load, there is no authored static portfolio content in that shell. Check this failure mode separately from remote image failures; any static fallback should be reviewed as a functional change.
+
+## No independent project-detail URLs
+
+The three Project instances are rendered directly by Home and no project-detail routes are registered. A project title or its image URL is not an independent portfolio page. Until reviewed routes exist, avoid advertising deep links to individual projects or assuming that selecting a card opens a gallery.
