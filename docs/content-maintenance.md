@@ -67,3 +67,7 @@ Do not commit private contact information or assets without permission to publis
 ## Coordinating the two logo assets
 
 The navbar and About section reference separate Cloudinary image URLs; the document favicon uses the navbar image URL. Treat these as three publication surfaces when replacing brand artwork. Confirm that the compact header asset remains identifiable at its displayed size and that the larger About asset has the intended proportions, without assuming either source file can replace the other unchanged.
+
+## Reordering projects
+
+The first Project in `Home.tsx` uses the CSS entrance animation, while the later two use `AnimatedSection` and the second also sets `reverse`. When changing portfolio order, review the wrappers, section IDs and alternating layout together rather than moving only titles. Verify that the intended project name still matches each cover.
