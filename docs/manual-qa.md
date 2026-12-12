@@ -156,3 +156,7 @@ For each actual preview or deployment review, record the Git commit, target URL,
 ## Fixed header at browser zoom
 
 At 100%, 200% and 400% browser zoom, inspect the beginning of the About section and the first project. The fixed navigation and the About wrapper's `pt-24 md:pt-28` spacing should be reviewed together; verify the logo and caption remain reachable without hidden content. Record viewport dimensions and zoom if the header overlaps the page.
+
+## Mixed cover aspect ratios
+
+In a disposable local checkout, exercise a portrait and a landscape cover with the existing Project component. Check the mobile fixed-height image, desktop reversed second-card layout and title alignment. Restore approved artwork after the check. A visually acceptable crop in one layout is not evidence that the other layout preserves the subject.
