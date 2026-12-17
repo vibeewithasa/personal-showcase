@@ -49,7 +49,7 @@ Use `npm run lint` for ESLint and `npm run build` for TypeScript plus Vite produ
 
 ### Files served by the production preview
 
-Vite writes the production site to `dist/`, with the HTML entry and bundled assets. Treat the directory as generated output. Make changes in the source files, run `npm run build` again and refresh `npm run preview`. Keep the entry and asset files from the same build when inspecting a prospective release.
+Vite writes the production site to `dist/`, with the HTML entry and bundled assets. Treat the directory as generated output. Make changes in the source files, run `npm run build` again and refresh `npm run preview`. Keep the entry and asset files from the same build when inspecting a prospective release. A built asset under `dist/assets/` and a file copied from `public/` have different provenance. For example, `public/vite.svg` is copied into the output but is not the favicon declared in `index.html`. If branding looks stale, identify the resource the browser actually requested before editing or removing any file.
 
 ## Animation ownership and defaults
 

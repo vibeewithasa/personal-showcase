@@ -56,7 +56,7 @@ These steps are separate from changing a project image, and do not imply that me
 2. Check image crops on narrow and wide screens.
 3. Verify external links and accessible image descriptions.
 4. Run `npm run lint` and `npm run build`.
-5. Preview the production build with `npm run preview`.
+5. Preview the production build with `npm run preview`. In the Network panel, check which file supplies the favicon and whether each changed project cover was loaded from Cloudinary. Review HTTP failures with the page open, since these remote resources are outside the local build.
 
 Do not commit private contact information or assets without permission to publish them.
 
